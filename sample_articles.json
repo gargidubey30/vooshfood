@@ -1,0 +1,14 @@
+{
+  "articles": [
+    {
+      "url": "https://news.com/article1",
+      "title": "AI Revolution",
+      "text": "Artificial Intelligence is transforming industries by automating tasks..."
+    },
+    {
+      "url": "https://news.com/article2",
+      "title": "Space Exploration",
+      "text": "NASA recently launched a new mission to explore Mars..."
+    }
+  ]
+}

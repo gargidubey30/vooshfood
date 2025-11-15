@@ -1,0 +1,14 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "url": "https://news.com/article1",
+      "text": "NASA recently launched a new mission to explore Mars. The spacecraft carries advanced sensors to study the planet's atmosphere and surface."
+    },
+    {
+      "id": 2,
+      "url": "https://news.com/article2",
+      "text": "Artificial Intelligence is transforming industries by automating tasks, improving accuracy, and enabling smarter decision-making."
+    }
+  ]
+}
